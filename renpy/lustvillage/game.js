@@ -8,16 +8,16 @@ window.game = {
 
     developer: "Mr.c",
 
-    version: "1.10",
+    version: "1.15",
 
     engine: "Ren'Py",
     
     status: "Ongoing",
-    badge: "",
+    badge: "Update",
 
-    released: "25-07-2026",
+    released: "23-11-2026",
 
-    updated: "25-07-2026",
+    updated: "23-11-2026",
 
     languages: [
          "English",
@@ -26,7 +26,7 @@ window.game = {
     
     showCredit: true,
 
-    featured: false,
+    featured: true,
     
     folder: "renpy/lustvillage",
 
@@ -72,11 +72,11 @@ window.game = {
 
     
     download: {
-    paid: false,
+    paid: true,
     free: true,
 
-    paidLink: "",
-    freeLink: "https://move2link.co/0e8049f"
+    paidLink: "https://move2link.co/0e8049f",
+    freeLink: "https://move2link.co/3bcb1b6"
 },
 
 };

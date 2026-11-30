@@ -8,16 +8,16 @@ window.game = {
 
     developer: "Oldcat",
 
-    version: "Chapter 12",
+    version: "Chapter 13",
 
     engine: "Ren'Py",
     
     status: "Ongoing",
-    badge: "",
+    badge: "Update",
 
-    released: "25-09-2026",
+    released: "22-11-2026",
 
-    updated: "26-09-2026",
+    updated: "26-11-2026",
 
     languages: [
          "English",

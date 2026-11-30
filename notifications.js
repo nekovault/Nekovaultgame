@@ -20,6 +20,26 @@
 
 window.NEKO_NOTIFICATIONS = [
     {
+        "id": "update-2026-11-30-the-nexus",
+        "title": "The Nexus",
+        "folder": "renpy/thenexus"
+    },
+    {
+        "id": "update-2026-11-30-twisted-memories",
+        "title": "Twisted Memories",
+        "folder": "renpy/twistedmemoris"
+    },
+    {
+        "id": "update-2026-11-30-lust-village",
+        "title": "Lust Village",
+        "folder": "renpy/lustvillage"
+    },
+    {
+        "id": "update-2026-11-30-myth-of-slayer",
+        "title": "Myth Of Slayer",
+        "folder": "renpy/mos"
+    },
+    {
         "id": "update-2026-11-26-shattered-mind",
         "title": "Shattered Mind V.30 Beta",
         "folder": "renpy/shatteredminds",
@@ -58,7 +78,7 @@ window.NEKO_NOTIFICATIONS = [
     {
         "id": "update-2026-11-22-oppai-odessey",
         "title": "Oppai Odessey",
-        "folder": "renpy/oppaiodyssey",
+        "folder": "renpy/oppaiodessey",
         "publishedAt": "2026-11-22T12:00:00+08:00"
     },
     {
