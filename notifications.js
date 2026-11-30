@@ -22,22 +22,26 @@ window.NEKO_NOTIFICATIONS = [
     {
         "id": "update-2026-11-30-the-nexus",
         "title": "The Nexus",
-        "folder": "renpy/thenexus"
+        "folder": "renpy/thenexus",
+        "publishedAt": "2026-11-30T15:50:53.091+08:00"
     },
     {
         "id": "update-2026-11-30-twisted-memories",
         "title": "Twisted Memories",
-        "folder": "renpy/twistedmemoris"
+        "folder": "renpy/twistedmemoris",
+        "publishedAt": "2026-11-30T15:50:53.091+08:00"
     },
     {
         "id": "update-2026-11-30-lust-village",
         "title": "Lust Village",
-        "folder": "renpy/lustvillage"
+        "folder": "renpy/lustvillage",
+        "publishedAt": "2026-11-30T15:50:53.091+08:00"
     },
     {
         "id": "update-2026-11-30-myth-of-slayer",
         "title": "Myth Of Slayer",
-        "folder": "renpy/mos"
+        "folder": "renpy/mos",
+        "publishedAt": "2026-11-30T15:50:53.091+08:00"
     },
     {
         "id": "update-2026-11-26-shattered-mind",
