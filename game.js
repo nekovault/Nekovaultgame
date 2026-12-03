@@ -3,6 +3,9 @@
 // =========================
 
 const gameList = [
+    "renpy/blueholeproject/game.js",
+    "renpy/confinedandhorny/game.js",
+    "renpy/goodbyeternity/game.js",
     "renpy/thenexus/game.js",
     "renpy/twistedmemoris/game.js",
     "renpy/lustvillage/game.js",
@@ -52,7 +55,6 @@ const gameList = [
     "renpy/antipoda/game.js",
     "renpy/summerremake/game.js",
     "renpy/risefrom/game.js",
-    "renpy/confinedandhorny/game.js",
     "renpy/deathless/game.js",
     "renpy/wildcat/game.js",
     "renpy/cheekygostgirl/game.js",

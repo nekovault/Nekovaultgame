@@ -8,16 +8,16 @@ window.game = {
 
     developer: "Tukann",
 
-    version: "0.29.1",
+    version: "0.30.3",
 
-    engine: "Ren'Py",
+    engine: "Html",
     
     status: "Ongoing",
-    badge: "",
+    badge: "Update",
 
-    released: "06-10-2026",
+    released: "01-12-2026",
 
-    updated: "06-10-2026",
+    updated: "01-12-2026",
 
     languages: [
          "English",
@@ -25,7 +25,7 @@ window.game = {
     
     showCredit: false,
 
-    featured: false,
+    featured: true,
     
     folder: "renpy/confinedandhorny",
 
