@@ -8,16 +8,16 @@ window.game = {
 
     developer: "Pink Vice Studio",
 
-    version: "0.5",
+    version: "0.6",
 
     engine: "Ren'Py",
     
     status: "Ongoing",
-    badge: "",
+    badge: "Update",
 
-    released: "13-08-2026",
+    released: "01-12-2026",
 
-    updated: "08-09-2026",
+    updated: "02-12-2026",
 
     languages: [
          "English",
@@ -26,7 +26,7 @@ window.game = {
     
     showCredit: true,
 
-    featured: false,
+    featured: true,
     
     folder: "renpy/thelastorder",
 
@@ -40,7 +40,7 @@ window.game = {
 
     windows: true,
     
-    size: "700 MB",
+    size: "900 MB",
 
     linux: false,
 

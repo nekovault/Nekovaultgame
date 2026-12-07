@@ -13,11 +13,11 @@ window.game = {
     engine: "Ren'Py",
     
     status: "Ongoing",
-    badge: "",
+    badge: "Update",
 
     released: "19-09-2026",
 
-    updated: "19-09-2026",
+    updated: "04-12-2026",
 
     languages: [
          "English",
@@ -26,7 +26,7 @@ window.game = {
     
     showCredit: true,
 
-    featured: false,
+    featured: true,
     
     folder: "renpy/indifferenttostride",
 
@@ -76,7 +76,7 @@ window.game = {
     free: true,
 
     paidLink: "https://move2link.co/697b481",
-    freeLink: "https://sfl.gl/YV6AGEz"
+    freeLink: "https://move2link.co/6b93abf"
 },
 
 };

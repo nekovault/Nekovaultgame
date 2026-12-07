@@ -20,6 +20,36 @@
 
 window.NEKO_NOTIFICATIONS = [
     {
+        "id": "update-2026-12-07-indifferent-to-stride",
+        "title": "Indifferent To Srtide",
+        "folder": "renpy/indifferenttostride"
+    },
+    {
+        "id": "update-2026-12-07-sorcerer-slayer",
+        "title": "Sorcerer Slaye 0.20",
+        "folder": "renpy/sorcererslayer"
+    },
+    {
+        "id": "update-2026-12-07-forbidden-thoughts",
+        "title": "Forbidden Thoughts Ch2-Up7",
+        "folder": "renpy/forbiddenthouhts"
+    },
+    {
+        "id": "update-2026-12-07-my-happy-life",
+        "title": "My Happy Life Versi Android",
+        "folder": "rpgm/myhappylife"
+    },
+    {
+        "id": "update-2026-12-07-thr-last-order",
+        "title": "The Last Order 0.6",
+        "folder": "renpy/thelastorder"
+    },
+    {
+        "id": "update-2026-12-07-my-best-deal",
+        "title": "My Best Deal 0.4.9",
+        "folder": "renpy/mybestdeal"
+    },
+    {
         "id": "update-2026-12-03-bluehole-project",
         "title": "Bluehole Project v0.9",
         "folder": "renpy/blueholeproject"

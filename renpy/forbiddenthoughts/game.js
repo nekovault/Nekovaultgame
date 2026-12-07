@@ -13,11 +13,11 @@ window.game = {
     engine: "Renpy",
     
     status: "Ongoing",
-    badge: "",
+    badge: "Update",
 
-    released: "25-10-2026",
+    released: "04-12-2026",
 
-    updated: "25-10-2026",
+    updated: "04-12-2026",
 
     languages: [
          "English",
@@ -26,7 +26,7 @@ window.game = {
     
     showCredit: true,
 
-    featured: false,
+    featured: true,
     
     folder: "renpy/forbiddenthuoghts",
 
@@ -40,7 +40,7 @@ window.game = {
 
     windows: true,
     
-    size: "2 GB",
+    size: "2,5 GB",
 
     linux: false,
 

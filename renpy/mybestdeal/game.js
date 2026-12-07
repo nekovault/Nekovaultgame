@@ -8,16 +8,16 @@ window.game = {
 
     developer: "Pirot King",
 
-    version: "0.4.8",
+    version: "0.4.9",
 
     engine: "Ren'Py",
     
     status: "Ongoing",
-    badge: "",
+    badge: "Update",
 
-    released: "04-10-2026",
+    released: "12-11-2026",
 
-    updated: "21-10-2026",
+    updated: "23-11-2026",
 
     languages: [
          "Russia",
@@ -27,7 +27,7 @@ window.game = {
     
     showCredit: true,
 
-    featured: false,
+    featured: true,
     
     folder: "renpy/mybestdeal",
 

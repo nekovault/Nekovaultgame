@@ -13,7 +13,7 @@ window.game = {
     engine: "Ren'Py",
     
     status: "Ongoing",
-    badge: "Update",
+    badge: "",
 
     released: "22-11-2026",
 

@@ -13,7 +13,7 @@ window.game = {
     engine: "RPG Maker",
     
     status: "Ongoing",
-    badge: "",
+    badge: "New",
 
     released: "12-09-2026",
 
@@ -72,11 +72,11 @@ window.game = {
 
     
     download: {
-    paid: false,
+    paid: true,
     free: true,
 
-    paidLink: "",
-    freeLink: "https://move2link.co/17cee25"
+    paidLink: "https://move2link.co/c11051f",
+    freeLink: "https://move2link.co/c51d43e"
 },
 
 };
