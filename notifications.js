@@ -52,17 +52,20 @@ window.NEKO_NOTIFICATIONS = [
     {
         "id": "update-2026-12-03-bluehole-project",
         "title": "Bluehole Project v0.9",
-        "folder": "renpy/blueholeproject"
+        "folder": "renpy/blueholeproject",
+        "publishedAt": "2026-12-03T14:43:52.904+08:00"
     },
     {
         "id": "update-2026-12-03-confined-and-horny",
         "title": "Confined And Horny v0.30.3",
-        "folder": "renpy/confinedandhorny"
+        "folder": "renpy/confinedandhorny",
+        "publishedAt": "2026-12-03T14:43:52.904+08:00"
     },
     {
         "id": "update-2026-12-03-goodbye-eternity",
         "title": "Goodbye Eternity v0.15.1",
-        "folder": "renpy/goodbyeternity"
+        "folder": "renpy/goodbyeternity",
+        "publishedAt": "2026-12-03T14:43:52.904+08:00"
     },
     {
         "id": "update-2026-11-30-the-nexus",
