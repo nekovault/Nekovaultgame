@@ -52,56 +52,47 @@ window.NEKO_NOTIFICATIONS = [
     {
         "id": "update-2026-12-07-indifferent-to-stride",
         "title": "Indifferent To Srtide",
-        "folder": "renpy/indifferenttostride",
-        "publishedAt": "2026-12-07T16:13:41.757+08:00"
+        "folder": "renpy/indifferenttostride"
     },
     {
         "id": "update-2026-12-07-sorcerer-slayer",
         "title": "Sorcerer Slaye 0.20",
-        "folder": "renpy/sorcererslayer",
-        "publishedAt": "2026-12-07T16:13:41.757+08:00"
+        "folder": "renpy/sorcererslayer"
     },
     {
         "id": "update-2026-12-07-forbidden-thoughts",
         "title": "Forbidden Thoughts Ch2-Up7",
-        "folder": "renpy/forbiddenthoughts",
-        "publishedAt": "2026-12-07T16:13:41.757+08:00"
+        "folder": "renpy/forbiddenthoughts"
     },
     {
         "id": "update-2026-12-07-my-happy-life",
         "title": "My Happy Life Versi Android",
-        "folder": "rpgm/myhappylife",
-        "publishedAt": "2026-12-07T16:13:41.757+08:00"
+        "folder": "rpgm/myhappylife"
     },
     {
         "id": "update-2026-12-07-thr-last-order",
         "title": "The Last Order 0.6",
-        "folder": "renpy/thelastorder",
-        "publishedAt": "2026-12-07T16:13:41.757+08:00"
+        "folder": "renpy/thelastorder"
     },
     {
         "id": "update-2026-12-07-my-best-deal",
         "title": "My Best Deal 0.4.9",
-        "folder": "renpy/mybestdeal",
-        "publishedAt": "2026-12-07T16:13:41.757+08:00"
+        "folder": "renpy/mybestdeal"
     },
     {
         "id": "update-2026-12-03-bluehole-project",
         "title": "Bluehole Project v0.9",
-        "folder": "renpy/blueholeproject",
-        "publishedAt": "2026-12-03T14:43:52.904+08:00"
+        "folder": "renpy/blueholeproject"
     },
     {
         "id": "update-2026-12-03-confined-and-horny",
         "title": "Confined And Horny v0.30.3",
-        "folder": "renpy/confinedandhorny",
-        "publishedAt": "2026-12-03T14:43:52.904+08:00"
+        "folder": "renpy/confinedandhorny"
     },
     {
         "id": "update-2026-12-03-goodbye-eternity",
         "title": "Goodbye Eternity v0.15.1",
-        "folder": "renpy/goodbyeternity",
-        "publishedAt": "2026-12-03T14:43:52.904+08:00"
+        "folder": "renpy/goodbyeternity"
     },
     {
         "id": "update-2026-11-30-the-nexus",
