@@ -5,10 +5,12 @@
  * 1. Setiap kali menerbitkan game baru, tambahkan satu objek.
  * 2. Cukup isi id, title, dan folder.
  * 3. Jangan isi publishedAt untuk game baru. GitHub Actions akan mengisinya
- *    otomatis berdasarkan waktu commit/publikasi dalam zona WITA (+08:00),
- *    lalu menyimpan perubahan ke file ini.
- * 4. folder harus sama dengan folder game yang ada di gameList.
- * 5. publishedAt pada game lama dipertahankan sebagai data historis.
+ *    otomatis berdasarkan commit pertama yang menambahkan ID game tersebut,
+ *    dikonversi ke zona WITA (+08:00), lalu menyimpan perubahan ke file ini.
+ * 4. Jika ada publishedAt yang kosong dari entri lama, jalankan workflow
+ *    manual (Actions > NekoVault Publish Games > Run workflow) untuk mengisinya.
+ * 5. folder harus sama dengan folder game yang ada di gameList.
+ * 6. publishedAt yang sudah terisi tidak akan ditimpa.
  *
  * Contoh game baru:
  * {
