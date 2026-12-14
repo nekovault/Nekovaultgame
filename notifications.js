@@ -22,32 +22,38 @@ window.NEKO_NOTIFICATIONS = [
     {
         "id": "update-2026-12-14-project-spes",
         "title": "Project S.P.E.S V.18",
-        "folder": "renpy/projectspes"
+        "folder": "renpy/projectspes",
+        "publishedAt": "2026-12-14T14:30:06.131+08:00"
     },
     {
         "id": "update-2026-12-14-ava-velanox",
         "title": "AVA Velanox V.1.7",
-        "folder": "renpy/avavelanox"
+        "folder": "renpy/avavelanox",
+        "publishedAt": "2026-12-14T14:30:06.131+08:00"
     },
     {
         "id": "update-2026-12-14-milf-for-her",
         "title": "Milf For Her V.0.4",
-        "folder": "renpy/milfforher"
+        "folder": "renpy/milfforher",
+        "publishedAt": "2026-12-14T14:30:06.131+08:00"
     },
     {
         "id": "update-2026-12-14-echoes-of-2990",
         "title": "ECHOES Of 2990 Ch.3 - 0.3",
-        "folder": "renpy/echoesof2990"
+        "folder": "renpy/echoesof2990",
+        "publishedAt": "2026-12-14T14:30:06.131+08:00"
     },
     {
         "id": "update-2026-12-14-confess-to-me",
         "title": "Confess To Me V.U1",
-        "folder": "renpy/confesstome"
+        "folder": "renpy/confesstome",
+        "publishedAt": "2026-12-14T14:30:06.131+08:00"
     },
     {
         "id": "update-2026-12-14-stuck-in-my-game",
         "title": "Stuck In My Game V.13",
-        "folder": "renpy/stuckgame"
+        "folder": "renpy/stuckgame",
+        "publishedAt": "2026-12-14T14:30:06.131+08:00"
     },
     {
         "id": "update-2026-12-07-indifferent-to-stride",
