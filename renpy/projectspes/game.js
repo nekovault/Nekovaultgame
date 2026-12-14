@@ -8,16 +8,16 @@ window.game = {
 
     developer: "6Rairyu9",
 
-    version: "0.17",
+    version: "0.18",
 
     engine: "Ren'Py",
     
     status: "Ongoing",
-    badge: "",
+    badge: "Update",
 
-    released: "06-09-2026",
+    released: "09-12-2026",
 
-    updated: "09-09-2026",
+    updated: "09-12-2026",
 
     languages: [
          "English",
@@ -26,7 +26,7 @@ window.game = {
     
     showCredit: true,
 
-    featured: false,
+    featured: true,
     
     folder: "renpy/projectspes",
 
@@ -67,11 +67,11 @@ window.game = {
 
     
     download: {
-    paid: true,
+    paid: false,
     free: true,
 
-    paidLink: "https://move2link.co/d756863",
-    freeLink: "https://sfl.gl/0vCS6f"
+    paidLink: "",
+    freeLink: "https://move2link.co/56b00c2"
 },
 
 };

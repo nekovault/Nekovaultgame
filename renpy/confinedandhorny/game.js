@@ -13,7 +13,7 @@ window.game = {
     engine: "Html",
     
     status: "Ongoing",
-    badge: "Update",
+    badge: "",
 
     released: "01-12-2026",
 
@@ -25,7 +25,7 @@ window.game = {
     
     showCredit: false,
 
-    featured: true,
+    featured: false,
     
     folder: "renpy/confinedandhorny",
 

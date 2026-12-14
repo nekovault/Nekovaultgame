@@ -3,6 +3,12 @@
 // =========================
 
 const gameList = [
+    "renpy/projectspes/game.js",
+    "renpy/avavelanox/game.js",
+    "renpy/milfforher/game.js",
+    "renpy/echoesoff2990/game.js",
+    "renpy/confesstome/game.js",
+    "renpy/stuckgame/game.js",
     "renpy/indifferenttostride/game.js",
     "renpy/sorcererslayer/game.js",
     "renpy/forbiddenthoughts/game.js",
@@ -72,9 +78,7 @@ const gameList = [
     "renpy/60dayofus/game.js",
     "renpy/mycuteroomate/game.js",
     "renpy/neetangel/game.js",
-    "renpy/stuckgame/game.js",
     "renpy/reyatheelf/game.js",
-    "renpy/projectspes/game.js",
     "renpy/correctional/game.js",
     "renpy/isekaiparadise/game.js",
     "renpy/worldofsecret/game.js",
@@ -98,7 +102,6 @@ const gameList = [
     "renpy/bbanother/game.js",    
     "renpy/abyssallust/game.js",
     "renpy/mayflay/game.js",  
-    "renpy/echoesoff2990/game.js",
     "renpy/cristalys/game.js",
     "renpy/boundbylust/game.js",
     "renpy/anordinarilife/game.js",

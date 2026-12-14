@@ -8,16 +8,16 @@ window.game = {
 
     developer: "Niinko",
 
-    version: "0.12.1",
+    version: "0.13",
 
     engine: "Ren'Py",
     
     status: "Ongoing",
-    badge: "",
+    badge: "Update",
 
-    released: "11-09-2026",
+    released: "05-11-2026",
 
-    updated: "11-09-2026",
+    updated: "05-11-2026",
 
     languages: [
          "English",
@@ -26,7 +26,7 @@ window.game = {
     
     showCredit: true,
 
-    featured: false,
+    featured: true,
     
     folder: "renpy/stuckgame",
 
@@ -38,9 +38,9 @@ window.game = {
 
     android: true,
 
-    windows: true,
+    windows: false,
     
-    size: "700 MB",
+    size: "900 MB",
 
     linux: false,
 
@@ -72,11 +72,11 @@ window.game = {
 
     
     download: {
-    paid: true,
+    paid: false,
     free: true,
 
-    paidLink: "https://move2link.co/e44e784",
-    freeLink: "https://sfl.gl/Ulqrv"
+    paidLink: "",
+    freeLink: "https://move2link.co/6fe934f"
 },
 
 };
