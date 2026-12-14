@@ -37,7 +37,7 @@ window.NEKO_NOTIFICATIONS = [
     {
         "id": "update-2026-12-14-echoes-of-2990",
         "title": "ECHOES Of 2990 Ch.3 - 0.3",
-        "folder": "renpy/echoesof2990"
+        "folder": "renpy/echoesoff2990"
     },
     {
         "id": "update-2026-12-14-confess-to-me",
@@ -64,7 +64,7 @@ window.NEKO_NOTIFICATIONS = [
     {
         "id": "update-2026-12-07-forbidden-thoughts",
         "title": "Forbidden Thoughts Ch2-Up7",
-        "folder": "renpy/forbiddenthouhts",
+        "folder": "renpy/forbiddenthoughts",
         "publishedAt": "2026-12-07T16:13:41.757+08:00"
     },
     {
