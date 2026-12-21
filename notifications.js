@@ -24,27 +24,32 @@ window.NEKO_NOTIFICATIONS = [
     {
         "id": "update-2026-12-21-growing-thing-up",
         "title": "Growing Things Up",
-        "folder": "renpy/growingthingsup"
+        "folder": "renpy/growingthingsup",
+        "publishedAt": "2026-12-21T16:36:11.000+08:00"
     },
     {
         "id": "update-2026-12-21-distortium",
         "title": "Distortium V.0.4.0",
-        "folder": "renpy/distortium"
+        "folder": "renpy/distortium",
+        "publishedAt": "2026-12-21T16:36:11.000+08:00"
     },
     {
         "id": "update-2026-12-21-jujutsu-trainer",
         "title": "Jujutsu Trainer V.0.034",
-        "folder": "renpy/jujutsutrainer"
+        "folder": "renpy/jujutsutrainer",
+        "publishedAt": "2026-12-21T16:36:11.000+08:00"
     },
     {
         "id": "update-2026-12-21-gyaru-netorip",
         "title": "Gyaru Netorip",
-        "folder": "rpgm/gyarunetorip"
+        "folder": "rpgm/gyarunetorip",
+        "publishedAt": "2026-12-21T16:36:11.000+08:00"
     },
     {
         "id": "update-2026-12-21-driven-by-desire",
         "title": "Driven By Desire V.0.6.0",
-        "folder": "renpy/drivenby"
+        "folder": "renpy/drivenby",
+        "publishedAt": "2026-12-21T16:36:11.000+08:00"
     },
     {
         "id": "update-2026-12-14-project-spes",
