@@ -3,6 +3,11 @@
 // =========================
 
 const gameList = [
+    "renpy/growingthingsup/game.js",
+    "renpy/distortium/game.js",
+    "renpy/jujutsutrainer/game.js",
+    "rpgm/gyarunetorip/game.js",
+    "renpy/drivenby/game.js",
     "renpy/projectspes/game.js",
     "renpy/avavelanox/game.js",
     "renpy/milfforher/game.js",
@@ -83,7 +88,6 @@ const gameList = [
     "renpy/isekaiparadise/game.js",
     "renpy/worldofsecret/game.js",
     "renpy/spyxtaxi/game.js",
-    "renpy/drivenby/game.js",
     "renpy/devotedwife/game.js",
     "rpgm/tsukishiro/game.js",
     "renpy/shadowsofdesire/game.js",
@@ -105,7 +109,6 @@ const gameList = [
     "renpy/cristalys/game.js",
     "renpy/boundbylust/game.js",
     "renpy/anordinarilife/game.js",
-    "renpy/distortium/game.js",
     "renpy/loveandtemptation/game.js",
     "renpy/loveandtemptation1-9/game.js",
     "renpy/hana2share/game.js",

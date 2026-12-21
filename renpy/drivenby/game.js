@@ -8,16 +8,16 @@ window.game = {
 
     developer: "KloppStyle",
 
-    version: "0.5.75",
+    version: "0.6.0",
 
     engine: "Ren'Py",
     
     status: "Ongoing",
-    badge: "",
+    badge: "Update",
 
-    released: "02-09-2026",
+    released: "11-12-2026",
 
-    updated: "02-09-2026",
+    updated: "13-12-2026",
 
     languages: [
          "English",
@@ -26,7 +26,7 @@ window.game = {
     
     showCredit: true,
 
-    featured: false,
+    featured: true,
     
     folder: "renpy/drivenby",
 
@@ -65,7 +65,7 @@ window.game = {
     // TAG
     // =========================
 
-    genres: "3DCG, Male protagonist, Animated, Adventure, Humor, Mobile game, Romance, MILF, Big Ass, Big tits, Voyeurism, Vaginal sex\nFuture tags: Harem, Anal sex, Group Sex, Handjob, Titfuck, Creampie",
+    genres: "3DCG, Male protagonist, Animated, Adventure, Humor, Mobile game, Romance, MILF, Big Ass, Big tits, Voyeurism, Vaginal sex, Harem, Anal sex, Group Sex, Handjob, Titfuck, Creampie",
     
     synopsis: "Seorang pemuda sederhana dari desa, setelah mencapai usia dewasa dan menyelesaikan studinya, dalam rutinitas pedesaannya sehari-hari bertanya pada diri sendiri – “Apa selanjutnya? Akankah aku tinggal di sini selamanya atau akankah aku mengatasi ketakutanku dan mencoba peruntungan di kota besar?” Akankah kota besar memikat pemuda itu dengan gadis-gadis seksi dan prospek yang bagus, atau akankah ia tetap tinggal di desa dan tidak pernah merasakan dunia di luar sana?",
 
@@ -75,8 +75,8 @@ window.game = {
     paid: true,
     free: true,
 
-    paidLink: "https://move2link.co/ab0c162",
-    freeLink: "https://move2link.co/ac8dfc2"
+    paidLink: "https://move2link.co/f353eda",
+    freeLink: "https://move2link.co/354e9ea"
 },
 
 };

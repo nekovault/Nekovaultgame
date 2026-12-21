@@ -8,16 +8,16 @@ window.game = {
 
     developer: "Electrozinhu",
 
-    version: "0.3.0",
+    version: "0.4.0",
 
     engine: "Ren'Py",
     
     status: "Ongoing",
-    badge: "",
+    badge: "Update",
 
-    released: "31-7-2026",
+    released: "31-07-2026",
 
-    updated: "05-08-2026",
+    updated: "19-12-2026",
 
     languages: [
          "English",
@@ -26,7 +26,7 @@ window.game = {
     
     showCredit: true,
 
-    featured: false,
+    featured: true,
     
     folder: "renpy/distortium",
 
@@ -38,9 +38,9 @@ window.game = {
 
     android: true,
 
-    windows: true,
+    windows: false,
     
-    size: "1.9 GB / 4.7 GB",
+    size: "2.5 GB",
 
     linux: false,
 
@@ -76,7 +76,7 @@ window.game = {
     free: true,
 
     paidLink: "",
-    freeLink: "https://move2link.co/024400f"
+    freeLink: "https://move2link.co/8fb7775"
 },
 
 };
