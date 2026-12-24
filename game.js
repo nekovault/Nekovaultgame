@@ -3,6 +3,9 @@
 // =========================
 
 const gameList = [
+    "renpy/mafiacertificate/game.js",
+    "renpy/him/game.js",
+    "renpy/lifeasaninnocentwaitress/game.js",
     "renpy/growingthingsup/game.js",
     "renpy/distortium/game.js",
     "renpy/jujutsutrainer/game.js",
@@ -76,7 +79,6 @@ const gameList = [
     "renpy/companion/game.js",
     "rpgm/runawai/game.js",
     "renpy/ripples/game.js",
-    "renpy/indifferenttostride/game.js",
     "renpy/thedarkness/game.js",
     "renpy/deviantanomali/game.js",
     "renpy/oncelifetime/game.js",
@@ -101,7 +103,6 @@ const gameList = [
     "renpy/milfycity/game.js",
     "unity/yakuzarogue/game.js",
     "unity/summerclover/game.js",   
-    "renpy/mafiacertificate/game.js",
     "renpy/fromthesin/game.js",
     "renpy/bbanother/game.js",    
     "renpy/abyssallust/game.js",

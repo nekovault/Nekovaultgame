@@ -8,16 +8,16 @@ window.game = {
 
     developer: "Gremory",
 
-    version: "0.5.4",
+    version: "0.7.0",
 
     engine: "Ren'Py",
     
     status: "Ongoing",
-    badge: "",
+    badge: "Update",
 
-    released: "26-02-2026",
+    released: "21-12-2026",
 
-    updated: "10-03-2026",
+    updated: "21-12-2026",
 
     languages: [
          "English",
@@ -26,7 +26,7 @@ window.game = {
     
     showCredit: false,
 
-    featured: false,
+    featured: true,
     
     folder: "renpy/mafiacertificate",
 
@@ -74,7 +74,7 @@ window.game = {
     free: true,
 
     paidLink: "",
-    freeLink: "https://move2link.co/9f56380"
+    freeLink: "https://exe.io/VQIQW"
 },
 
 };
