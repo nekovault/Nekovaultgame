@@ -24,17 +24,20 @@ window.NEKO_NOTIFICATIONS = [
     {
         "id": "update-2026-12-24-mafia-certificate",
         "title": "Mafia Certificate V.0.7.0",
-        "folder": "renpy/mafiacerticate"
+        "folder": "renpy/mafiacerticate",
+        "publishedAt": "2026-12-24T14:57:50.000+08:00"
     },
     {
         "id": "update-2026-12-24-him",
         "title": "HIM V.0.5.1",
-        "folder": "renpy/him"
+        "folder": "renpy/him",
+        "publishedAt": "2026-12-24T14:57:50.000+08:00"
     },
     {
         "id": "update-2026-12-24-life-as-an-innocent-waitress",
         "title": "Life As An Innocent Waitress V.0.6.2",
-        "folder": "renpy/mafiacerticate"
+        "folder": "renpy/mafiacerticate",
+        "publishedAt": "2026-12-24T14:57:50.000+08:00"
     },
     {
         "id": "update-2026-12-21-growing-thing-up",
