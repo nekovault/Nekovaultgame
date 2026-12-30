@@ -8,16 +8,16 @@ window.game = {
 
     developer: "Soultice",
 
-    version: "0.9",
+    version: "1.0",
 
     engine: "Ren'Py",
     
     status: "Ongoing",
-    badge: "",
+    badge: "Update",
 
-    released: "24-8-2026",
+    released: "26-12-2026",
 
-    updated: "24-8-2026",
+    updated: "28-12-2026",
 
     languages: [
          "English",
@@ -26,7 +26,7 @@ window.game = {
     
     showCredit: true,
 
-    featured: false,
+    featured: true,
     
     folder: "renpy/isekaiparadise",
 
@@ -40,7 +40,7 @@ window.game = {
 
     windows: false,
     
-    size: "3.7 GB",
+    size: "3.9 GB",
 
     linux: false,
 
@@ -72,11 +72,11 @@ window.game = {
 
     
     download: {
-    paid: true,
+    paid: false,
     free: true,
 
-    paidLink: "https://move2link.co/37a7ccb",
-    freeLink: "https://move2link.co/8cd1e94"
+    paidLink: "",
+    freeLink: "https://move2link.co/dc265b1"
 },
 
 };

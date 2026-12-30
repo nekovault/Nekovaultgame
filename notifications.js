@@ -22,6 +22,16 @@
 
 window.NEKO_NOTIFICATIONS = [
     {
+        "id": "update-2026-12-30-isekai-paradise",
+        "title": "Isekai Paradise V.1.0",
+        "folder": "renpy/isekaiparadise"
+    },
+    {
+        "id": "update-2026-12-30-by-juctice-or-mercy",
+        "title": "By Justice Or Mercy V.27",
+        "folder": "renpy/byjusticeormercy"
+    },
+    {
         "id": "update-2026-12-24-mafia-certificate",
         "title": "Mafia Certificate V.0.7.0",
         "folder": "renpy/mafiacerticate"

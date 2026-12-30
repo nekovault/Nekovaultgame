@@ -3,6 +3,8 @@
 // =========================
 
 const gameList = [
+    "renpy/isekaiparadise/game.js",
+    "renpy/byjusticeormercy/game.js",
     "renpy/mafiacertificate/game.js",
     "renpy/him/game.js",
     "renpy/lifeasaninnocentwaitress/game.js",
@@ -87,7 +89,6 @@ const gameList = [
     "renpy/neetangel/game.js",
     "renpy/reyatheelf/game.js",
     "renpy/correctional/game.js",
-    "renpy/isekaiparadise/game.js",
     "renpy/worldofsecret/game.js",
     "renpy/spyxtaxi/game.js",
     "renpy/devotedwife/game.js",
